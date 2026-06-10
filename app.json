@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Akamwanyi App",
+    "slug": "akamwanyi-app",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "38a6a4de-c6d6-4bac-9518-06561b91fae5"
+      }
+    },
+    "owner": "0xmasai",
+    "android": {
+      "package": "com.company.akamwanyi"
+    }
+  }
+}

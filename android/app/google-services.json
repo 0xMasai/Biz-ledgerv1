@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70063061531",
+    "project_id": "akamwanyi-e4760",
+    "storage_bucket": "akamwanyi-e4760.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70063061531:android:c4cfb6381dbcc7e642d6be",
+        "android_client_info": {
+          "package_name": "com.company.akamwanyi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMCx3Di3YgK3izEwXiFSqn1qtMUu1deoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
